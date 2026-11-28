@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="github_banner_lake.jpg" alt="Mountain landscape banner" width="100%" />
+</p>
+
 <div align="left">
 
 # Hi, I'm Yarek 👋
